@@ -6,7 +6,6 @@ A personal Chess.com analytics dashboard. Type a username, get every game they'v
 
 Built mostly because chess.com's own "stats" page only goes back 90 days and skips a lot of stuff I wanted to see.
 
-![Dashboard screenshot](screenshot.png)
 
 ## What it does
 
